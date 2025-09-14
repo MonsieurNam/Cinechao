@@ -1,0 +1,88 @@
+{
+  "development": {
+    "username": "sa",
+    "password": "12345",
+    "database": "cinechao_db",
+    "host": "localhost",
+    "dialect": "mssql",
+    "dialectOptions": {
+      "encrypt": true,
+      "trustServerCertificate": true,
+      "requestTimeout": 60000,
+      "connectionTimeout": 60000,
+      "options": {
+        "useUTC": true,
+        "enableArithAbort": true,
+        "requestTimeout": 60000,
+        "connectionTimeout": 60000,
+        "cancelTimeout": 5000,
+        "packetSize": 4096,
+        "useColumnNames": false,
+        "multipleActiveResultSets": false
+      }
+    },
+    "pool": {
+      "max": 5,
+      "min": 0,
+      "acquire": 60000,
+      "idle": 10000
+    },
+    "logging": true
+  },
+  "test": {
+    "username": "sa",
+    "password": "12345",
+    "database": "cinechao_db",
+    "host": "localhost",
+    "dialect": "mssql",
+    "dialectOptions": {
+      "encrypt": true,
+      "trustServerCertificate": true,
+      "requestTimeout": 60000,
+      "connectionTimeout": 60000,
+      "options": {
+        "useUTC": true,
+        "enableArithAbort": true,
+        "requestTimeout": 60000,
+        "connectionTimeout": 60000
+      }
+    },
+    "pool": {
+      "max": 5,
+      "min": 0,
+      "acquire": 60000,
+      "idle": 10000
+    },
+    "logging": false
+  },
+  "production": {
+    "username": "sa",
+    "password": "12345",
+    "database": "cinechao_db",
+    "host": "localhost",
+    "dialect": "mssql",
+    "dialectOptions": {
+      "encrypt": true,
+      "trustServerCertificate": true,
+      "requestTimeout": 60000,
+      "connectionTimeout": 60000,
+      "options": {
+        "useUTC": true,
+        "enableArithAbort": true,
+        "requestTimeout": 60000,
+        "connectionTimeout": 60000,
+        "cancelTimeout": 5000,
+        "packetSize": 4096,
+        "useColumnNames": false,
+        "multipleActiveResultSets": false
+      }
+    },
+    "pool": {
+      "max": 10,
+      "min": 0,
+      "acquire": 60000,
+      "idle": 10000
+    },
+    "logging": false
+  }
+}
