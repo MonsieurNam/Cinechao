@@ -7,7 +7,7 @@
 
 1. Thêm API key tờ google AI studio vào .env:
 
-GOOGLE_API_KEY="AIzaSyBGU6KEZD3E8epGmlhvkXDj6OqejrwQZfI"
+GOOGLE_API_KEY="AIxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 
 2. Mở một cửa sổ Terminal (hoặc PowerShell) mới. Chạy lệnh sau để tải về và khởi động Elasticsearch. Lần đầu tiên chạy có thể mất vài phút để tải image:
 
